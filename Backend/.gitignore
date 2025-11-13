@@ -1,1 +1,6 @@
-".env" 
+# Node
+node_modules/
+.env
+
+# MongoDB local database
+data/
